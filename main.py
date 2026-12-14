@@ -203,9 +203,9 @@ CE_SKULL = '<tg-emoji emoji-id="6035142758480482309">💀</tg-emoji>'
 CE_GLOBE = '<tg-emoji emoji-id="6028126693179264852">🌐</tg-emoji>'
 
 # ==================== CONFIG ====================
-TOKEN = '8849202188:AAFOycWuJ1wypyYWBK9crDhx2m4QQZbOGTI'
-OWNER_ID = 6914205738
-ADMIN_IDS = {6914205738}
+TOKEN = '9099108320:AAHP6gojhtrrOk4zUOkH5k6fO3idh7x0jXc'
+OWNER_ID = 7674010395
+ADMIN_IDS = {7674010395}
 
 CHANNELS_FILE = 'force_channels.json'
 USERS_DATA_FILE = 'users_db.json'
